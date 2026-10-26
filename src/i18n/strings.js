@@ -8,9 +8,9 @@ export const STRINGS = {
       product: {
         kicker: 'The standard, in action',
         title: 'APC sets the context. APX brings the crew.',
-        body: 'APX v2 implements APC in a local runtime for installing, coordinating, and managing AI agents. The standard stays tool-neutral; APX adds the crew and operator experience.',
+        body: 'APX implements APC in a local runtime for installing, coordinating, and managing AI agents. The standard stays tool-neutral; APX adds the crew and operator experience.',
         crew: 'Meet the APX crew',
-        link: 'Explore APX v2'
+        link: 'Explore APX'
       },
       grid: {
         portable: {
@@ -42,9 +42,9 @@ export const STRINGS = {
       product: {
         kicker: 'El estándar, en acción',
         title: 'APC ordena el contexto. APX pone al equipo en marcha.',
-        body: 'APX v2 implementa APC en un runtime local para instalar, coordinar y administrar agentes de IA. El estándar sigue siendo neutral a herramientas; APX suma el equipo y la experiencia de operación.',
+        body: 'APX implementa APC en un runtime local para instalar, coordinar y administrar agentes de IA. El estándar sigue siendo neutral a herramientas; APX suma el equipo y la experiencia de operación.',
         crew: 'Conocé al equipo de APX',
-        link: 'Explorá APX v2'
+        link: 'Explorá APX'
       },
       grid: {
         portable: {
