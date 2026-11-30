@@ -81,7 +81,7 @@ export function HomeProductCallout({ locale = 'en' }) {
           </div>
           <div className="apc-crew-caption">{t.crew}</div>
         </div>
-        <a className="apc-product-link" href="https://agentprojectcontext.github.io/apx/">
+        <a className="apc-product-link" href={locale === 'es' ? 'https://apxagent.app/es/' : 'https://apxagent.app/'}>
           {t.link} <span aria-hidden="true">→</span>
         </a>
       </div>

@@ -10,7 +10,7 @@ export const STRINGS = {
         title: 'APC sets the context. APX brings the crew.',
         body: 'APX implements APC in a local runtime for installing, coordinating, and managing AI agents. The standard stays tool-neutral; APX adds the crew and operator experience.',
         crew: 'Meet the APX crew',
-        link: 'Explore APX'
+        link: 'APX Agent official website'
       },
       grid: {
         portable: {
@@ -44,7 +44,7 @@ export const STRINGS = {
         title: 'APC ordena el contexto. APX pone al equipo en marcha.',
         body: 'APX implementa APC en un runtime local para instalar, coordinar y administrar agentes de IA. El estándar sigue siendo neutral a herramientas; APX suma el equipo y la experiencia de operación.',
         crew: 'Conocé al equipo de APX',
-        link: 'Explorá APX'
+        link: 'Sitio oficial de APX Agent'
       },
       grid: {
         portable: {
